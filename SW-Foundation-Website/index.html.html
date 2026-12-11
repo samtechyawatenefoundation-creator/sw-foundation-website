@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Samtechya Watene Foundation | SW Foundation</title>
+<meta name="description" content="Samtechya Watene Foundation works for eye care, health, education and community support in Yavatmal, Maharashtra.">
+<style>
+:root{--green:#176b45;--dark:#123b2b;--orange:#ef9b35;--light:#f5f8f5}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;font-family:Arial,sans-serif;color:#26352d;line-height:1.6}
+header{background:white;display:flex;align-items:center;justify-content:space-between;padding:12px 6%;position:sticky;top:0;z-index:10;box-shadow:0 2px 10px #0001}
+.logo{display:flex;align-items:center;gap:12px;color:var(--dark);font-weight:bold}
+.logo img{width:58px;height:58px;object-fit:contain}
+nav{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+nav a{color:#26352d;text-decoration:none;font-size:14px;font-weight:600}
+nav a:hover{color:var(--green)}
+.lang{background:var(--green);color:white;border:0;padding:9px 13px;border-radius:5px;cursor:pointer}
+.hero{min-height:490px;background:linear-gradient(90deg,#092d20dd,#092d2080),url('sw-banner.png') center/cover;display:flex;align-items:center;padding:60px 9%;color:white}
+.hero-content{max-width:680px}
+.hero h1{font-size:clamp(34px,5vw,56px);line-height:1.15;margin:0 0 20px}
+.hero p{font-size:19px}
+.btn{display:inline-block;background:var(--orange);color:#18291f;padding:12px 22px;border-radius:5px;text-decoration:none;font-weight:bold;margin:10px 8px 0 0}
+.btn.secondary{background:white;color:var(--green)}
+section{padding:65px 8%}
+.section-title{text-align:center;color:var(--green);font-size:32px;margin:0 0 12px}
+.intro{text-align:center;max-width:750px;margin:0 auto 35px;color:#64736a}
+.about{background:var(--light)}
+.about-grid,.cards,.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:22px}
+.card{background:white;padding:25px;border-radius:10px;box-shadow:0 5px 20px #0000000c}
+.card h3{color:var(--green);margin-top:0}
+.stat{text-align:center;background:var(--green);color:white;padding:28px 12px;border-radius:9px}
+.stat strong{font-size:35px;display:block;color:#ffd18b}
+.programs .card{border-bottom:4px solid var(--orange)}
+.impact{background:var(--dark);color:white}
+.impact .section-title{color:white}
+.impact .intro{color:#d7e5dc}
+.involved{background:#f5f8f5;text-align:center}
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.contact-item{background:var(--light);padding:22px;border-radius:8px}
+.contact-item a{color:var(--green);font-weight:bold;text-decoration:none;overflow-wrap:anywhere}
+footer{background:#102e22;color:white;text-align:center;padding:30px 15px}
+footer a{color:#ffd18b;text-decoration:none}
+.small{font-size:13px;color:#d5e1d9}
+@media(max-width:750px){
+ header{align-items:flex-start;gap:10px;flex-direction:column}
+ nav{gap:12px}
+ nav a{font-size:13px}
+ .hero{min-height:420px;padding:45px 7%}
+ section{padding:48px 6%}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">
+  <img src="sw-logo.png" alt="SW Foundation Logo">
+  <span>SW FOUNDATION<br><small>समतेच्या वाटेने फाउंडेशन</small></span>
+ </div>
+ <nav>
+  <a href="#home" data-en="Home" data-mr="मुख्यपृष्ठ">Home</a>
+  <a href="#about" data-en="About" data-mr="आमच्याबद्दल">About</a>
+  <a href="#programs" data-en="Programs" data-mr="उपक्रम">Programs</a>
+  <a href="#impact" data-en="Impact" data-mr="कार्य">Impact</a>
+  <a href="#contact" data-en="Contact" data-mr="संपर्क">Contact</a>
+  <button class="lang" onclick="toggleLanguage()">मराठी</button>
+ </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <div class="hero-content">
+  <h1 data-en="Together, We Can Create a Better Tomorrow"
+      data-mr="चला, एकत्र मिळून चांगले उद्याचे स्वप्न साकार करूया">
+      Together, We Can Create a Better Tomorrow</h1>
+  <p data-en="Working for better health, education and equal opportunities for every community."
+     data-mr="प्रत्येक समाजासाठी उत्तम आरोग्य, शिक्षण आणि समान संधी निर्माण करण्यासाठी आम्ही कार्यरत आहोत.">
+     Working for better health, education and equal opportunities for every community.</p>
+  <a href="#about" class="btn" data-en="Know Our Work" data-mr="आमचे कार्य जाणून घ्या">Know Our Work</a>
+  <a href="#contact" class="btn secondary" data-en="Contact Us" data-mr="संपर्क साधा">Contact Us</a>
+ </div>
+</section>
+
+<section id="about" class="about">
+ <h2 class="section-title" data-en="About Our Foundation" data-mr="आमच्या संस्थेबद्दल">About Our Foundation</h2>
+ <p class="intro" data-en="Samtechya Watene Foundation is a Section 8 non-profit organisation working with communities in Yavatmal district, Maharashtra."
+ data-mr="समतेच्या वाटेने फाउंडेशन ही कलम 8 अंतर्गत नोंदणीकृत ना-नफा संस्था असून महाराष्ट्रातील यवतमाळ जिल्ह्यातील समुदायांसोबत कार्य करते.">
+ Samtechya Watene Foundation is a Section 8 non-profit organisation working with communities in Yavatmal district, Maharashtra.</p>
+ <div class="about-grid">
+  <div class="card">
+   <h3 data-en="Our Mission" data-mr="आमचे ध्येय">Our Mission</h3>
+   <p data-en="To improve access to healthcare, education and support for people who need it most."
+   data-mr="गरजू लोकांपर्यंत आरोग्यसेवा, शिक्षण आणि आवश्यक मदत पोहोचवणे.">To improve access to healthcare, education and support for people who need it most.</p>
+  </div>
+  <div class="card">
+   <h3 data-en="Our Vision" data-mr="आमची दृष्टी">Our Vision</h3>
+   <p data-en="A society where everyone gets dignity, equal opportunity and access to essential services."
+   data-mr="प्रत्येक व्यक्तीला सन्मान, समान संधी आणि आवश्यक सेवांचा लाभ मिळणारा समाज निर्माण करणे.">A society where everyone gets dignity, equal opportunity and access to essential services.</p>
+  </div>
+ </div>
+</section>
+
+<section id="programs" class="programs">
+ <h2 class="section-title" data-en="Our Programs" data-mr="आमचे उपक्रम">Our Programs</h2>
+ <p class="intro" data-en="We work with local communities through these activities."
+ data-mr="स्थानिक समुदायांसोबत आम्ही खालील उपक्रम राबवतो.">We work with local communities through these activities.</p>
+ <div class="cards">
+  <div class="card"><h3 data-en="Eye Care Support" data-mr="नेत्रसेवा">Eye Care Support</h3>
+   <p data-en="Eye screening camps, referrals and support for cataract treatment."
+   data-mr="नेत्र तपासणी शिबिरे, रुग्णांना संदर्भ सेवा आणि मोतीबिंदू उपचारासाठी मदत.">Eye screening camps, referrals and support for cataract treatment.</p></div>
+  <div class="card"><h3 data-en="Health Camps" data-mr="आरोग्य शिबिरे">Health Camps</h3>
+   <p data-en="Community health camps and awareness activities."
+   data-mr="समुदाय आरोग्य शिबिरे आणि आरोग्यविषयक जनजागृती उपक्रम.">Community health camps and awareness activities.</p></div>
+  <div class="card"><h3 data-en="Patient Support" data-mr="रुग्ण सहाय्य">Patient Support</h3>
+   <p data-en="Helping patients with transport and essential support during treatment."
+   data-mr="उपचारादरम्यान रुग्णांना प्रवास आणि आवश्यक मदत उपलब्ध करून देणे.">Helping patients with transport and essential support during treatment.</p></div>
+  <div class="card"><h3 data-en="Education Support" data-mr="शैक्षणिक सहाय्य">Education Support</h3>
+   <p data-en="Supporting learning opportunities and English learning initiatives."
+   data-mr="शिक्षणाच्या संधी आणि इंग्रजी शिक्षण उपक्रमांना प्रोत्साहन देणे.">Supporting learning opportunities and English learning initiatives.</p></div>
+ </div>
+</section>
+
+<section class="impact" id="impact">
+ <h2 class="section-title" data-en="Our Work in Numbers" data-mr="आमच्या कार्याचा आढावा">Our Work in Numbers</h2>
+ <p class="intro" data-en="Organisation-reported activity figures."
+ data-mr="संस्थेने नोंदवलेली आतापर्यंतची कामगिरी.">Organisation-reported activity figures.</p>
+ <div class="stats">
+  <div class="stat"><strong>15</strong><span data-en="Eye Camps" data-mr="नेत्र तपासणी शिबिरे">Eye Camps</span></div>
+  <div class="stat"><strong>50+</strong><span data-en="Cataract Surgeries Supported" data-mr="मोतीबिंदू शस्त्रक्रियांसाठी मदत">Cataract Surgeries Supported</span></div>
+  <div class="stat"><strong>52</strong><span data-en="Online English Students" data-mr="ऑनलाइन इंग्रजी विद्यार्थी">Online English Students</span></div>
+  <div class="stat"><strong>5</strong><span data-en="Health Camps" data-mr="आरोग्य शिबिरे">Health Camps</span></div>
+ </div>
+</section>
+
+<section>
+ <h2 class="section-title" data-en="Where We Work" data-mr="आमचे कार्यक्षेत्र">Where We Work</h2>
+ <p class="intro" data-en="Our community activities are focused in Yavatmal district, Maharashtra."
+ data-mr="आमचे समुदाय आधारित उपक्रम महाराष्ट्रातील यवतमाळ जिल्ह्यात राबवले जातात.">Our community activities are focused in Yavatmal district, Maharashtra.</p>
+ <div class="card" style="text-align:center">
+  Yavatmal • Umarkhed • Darwha • Babhulgaon • Arni • Kalamb • Ralegaon • Mahagaon
+ </div>
+</section>
+
+<section class="involved">
+ <h2 class="section-title" data-en="Be a Part of the Change" data-mr="बदलाचा एक भाग व्हा">Be a Part of the Change</h2>
+ <p class="intro" data-en="Your time, support and contribution can help us reach more people."
+ data-mr="तुमचा वेळ, सहकार्य आणि योगदान अधिक लोकांपर्यंत पोहोचण्यास मदत करू शकते.">Your time, support and contribution can help us reach more people.</p>
+ <a class="btn" href="mailto:samtechyawatenefoundation@gmail.com?subject=Volunteer%20with%20SW%20Foundation" data-en="Volunteer With Us" data-mr="स्वयंसेवक बना">Volunteer With Us</a>
+ <a class="btn" href="#contact" data-en="Support Our Work" data-mr="आमच्या कार्याला मदत करा">Support Our Work</a>
+</section>
+
+<section id="contact">
+ <h2 class="section-title" data-en="Contact Us" data-mr="आमच्याशी संपर्क साधा">Contact Us</h2>
+ <p class="intro" data-en="For information, volunteering or partnership, contact our team."
+ data-mr="माहिती, स्वयंसेवा किंवा भागीदारीसाठी आमच्याशी संपर्क साधा.">For information, volunteering or partnership, contact our team.</p>
+ <div class="contact-grid">
+  <div class="contact-item"><h3 data-en="Call Us" data-mr="फोन करा">Call Us</h3>
+   <a href="tel:+919421806118">+91 9421806118</a></div>
+  <div class="contact-item"><h3 data-en="Email Us" data-mr="ई-मेल करा">Email Us</h3>
+   <a href="mailto:samtechyawatenefoundation@gmail.com">samtechyawatenefoundation@gmail.com</a></div>
+  <div class="contact-item"><h3 data-en="Location" data-mr="कार्यक्षेत्र">Location</h3>
+   <p data-en="Yavatmal, Maharashtra, India" data-mr="यवतमाळ, महाराष्ट्र, भारत">Yavatmal, Maharashtra, India</p></div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <strong>Samtechya Watene Foundation</strong>
+ <p>समतेच्या वाटेने फाउंडेशन</p>
+ <p class="small">Section 8 Company | CIN: U86900ME2026NPL475820</p>
+ <p class="small">© 2026 SW Foundation. All rights reserved.</p>
+</footer>
+
+<script>
+let currentLanguage="en";
+function toggleLanguage(){
+ currentLanguage=currentLanguage==="en"?"mr":"en";
+ document.querySelectorAll("[data-en]").forEach(el=>{
+  el.textContent=el.dataset[currentLanguage];
+ });
+ document.querySelector(".lang").textContent=currentLanguage==="en"?"मराठी":"English";
+ document.documentElement.lang=currentLanguage;
+}
+</script>
+</body>
+</html>
